@@ -4,9 +4,9 @@
 
 1,000 real .info one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [53,410 names on .info](https://unique.domains/tld/info); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [53,533 names on .info](https://unique.domains/tld/info); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-35,881 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 119 .info sales in the last 12 months, median $400.
+36,031 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 119 .info sales in the last 12 months, median $400.
 
 Live page: [unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=top_tld_page)
 
@@ -33,8 +33,10 @@ The first 20 rows of the file, in the file's order.
 | domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | flatware.info     | available | $5.25          | $29.49        | high           | low    | 8      |
+| drawbar.info      | available | $21.20         | $21.20        | high           | low    | 7      |
 | lawful.info       | available | $5             | $35.98        | high           | low    | 6      |
 | sideskirt.info    | available | $3.31          | $21.94        | high           | low    | 9      |
+| accessory.info    | resell    | —              | —             | high           | low    | 9      |
 | gonna.info        | available | $5.25          | $29.49        | high           | low    | 5      |
 | cowslip.info      | available | $5.25          | $29.49        | high           | low    | 7      |
 | mandola.info      | available | $3.31          | $21.94        | high           | low    | 7      |
@@ -50,8 +52,6 @@ The first 20 rows of the file, in the file's order.
 | luau.info         | available | $5.25          | $29.49        | high           | low    | 4      |
 | tfl.info          | resell    | —              | —             | high           | low    | 3      |
 | lobes.info        | available | $3.31          | $21.94        | medium         | low    | 5      |
-| signs.info        | resell    | —              | —             | high           | low    | 5      |
-| tee.info          | resell    | —              | —             | high           | low    | 3      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 21,405 names in the live list today.
+- The files hold 1,000 rows of the 22,890 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
