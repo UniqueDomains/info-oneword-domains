@@ -4,9 +4,9 @@
 
 1,000 real .info one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [58,438 names on .info](https://unique.domains/tld/info); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [61,885 names on .info](https://unique.domains/tld/info); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-39,086 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 119 .info sales in the last 12 months, median $400.
+41,956 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 119 .info sales in the last 12 months, median $400.
 
 Live page: [unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=top_tld_page)
 
@@ -43,15 +43,15 @@ The first 20 rows of the file, in the file's order.
 | thinkers.info     | resell    | —              | —             | high           | low    | 8      |
 | outlast.info      | resell    | —              | —             | high           | low    | 7      |
 | centralise.info   | available | $5             | —             | high           | low    | 10     |
+| synthfuel.info    | available | $5             | —             | high           | low    | 9      |
 | princex.info      | available | $3.31          | $21.94        | high           | low    | 7      |
 | enthusiastic.info | available | $5.25          | $29.49        | high           | low    | 12     |
 | busheling.info    | available | $5.25          | $29.49        | high           | low    | 9      |
+| incentre.info     | available | $21.20         | $21.20        | high           | low    | 8      |
 | attired.info      | available | $3.31          | $21.94        | high           | low    | 7      |
+| workmanlike.info  | available | $3.31          | $21.94        | high           | low    | 11     |
 | animosity.info    | available | $5.25          | $29.49        | high           | low    | 9      |
 | semifinals.info   | available | $5.25          | $29.49        | high           | low    | 10     |
-| vehicles.info     | resell    | —              | —             | high           | low    | 8      |
-| luau.info         | available | $5.25          | $29.49        | high           | low    | 4      |
-| tfl.info          | resell    | —              | —             | high           | low    | 3      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 28,240 names in the live list today.
+- The files hold 1,000 rows of the 30,969 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
