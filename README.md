@@ -4,9 +4,9 @@
 
 1,000 real .info one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [61,885 names on .info](https://unique.domains/tld/info); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [65,163 names on .info](https://unique.domains/tld/info); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-41,956 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 119 .info sales in the last 12 months, median $400.
+44,717 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 119 .info sales in the last 12 months, median $400.
 
 Live page: [unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=top_tld_page)
 
@@ -34,9 +34,10 @@ The first 20 rows of the file, in the file's order.
 | ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | flatware.info     | available | $5.25          | $29.49        | high           | low    | 8      |
 | drawbar.info      | available | $21.20         | $21.20        | high           | low    | 7      |
-| lawful.info       | available | $5             | $35.98        | high           | low    | 6      |
+| lawful.info       | available | $21.20         | $21.20        | high           | low    | 6      |
 | sideskirt.info    | available | $3.31          | $21.94        | high           | low    | 9      |
 | accessory.info    | resell    | —              | —             | high           | low    | 9      |
+| microcapsule.info | available | $5             | —             | high           | low    | 12     |
 | gonna.info        | available | $5.25          | $29.49        | high           | low    | 5      |
 | cowslip.info      | available | $5.25          | $29.49        | high           | low    | 7      |
 | mandola.info      | available | $3.31          | $21.94        | high           | low    | 7      |
@@ -51,7 +52,6 @@ The first 20 rows of the file, in the file's order.
 | attired.info      | available | $3.31          | $21.94        | high           | low    | 7      |
 | workmanlike.info  | available | $3.31          | $21.94        | high           | low    | 11     |
 | animosity.info    | available | $5.25          | $29.49        | high           | low    | 9      |
-| semifinals.info   | available | $5.25          | $29.49        | high           | low    | 10     |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 30,969 names in the live list today.
+- The files hold 1,000 rows of the 32,477 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
