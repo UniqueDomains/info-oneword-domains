@@ -1,14 +1,14 @@
-# 46,068 Available One-Word .info Domains
+# 48,797 Available One-Word .info Domains
 
-46,068 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 119 .info sales in the last 12 months, median $400.
+48,797 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 121 .info sales in the last 12 months, median $400.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 46,068 names at unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/info-oneword-domains/stargazers)
+**[See all 48,797 names at unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/info-oneword-domains/stargazers)
 
 **How many one-word .info domains are still available?**
 
-46,068 of the 66,644 .info names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+48,797 of the 69,587 .info names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .info domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $2.99, and renews at $29.99.
 
 **What do .info domains sell for?**
 
-119 .info sales in the last 12 months, median $400.
+121 .info sales in the last 12 months, median $400.
 
 ## Download
 
@@ -48,18 +48,18 @@ The first 20 names of the file in alphabetical order.
 | accelerate.info    | resell    | —              | —             | low    | 10     |
 | accessory.info     | resell    | —              | —             | low    | 9      |
 | acetic.info        | available | $5             | $35.98        | low    | 6      |
-| achievance.info    | available | $3.31          | $21.94        | low    | 10     |
 | acrogen.info       | available | $5.25          | $29.49        | low    | 7      |
 | acropolis.info     | resell    | —              | —             | low    | 9      |
 | activer.info       | available | $5.25          | $29.49        | low    | 7      |
 | activity.info      | resell    | —              | —             | low    | 8      |
 | adelphia.info      | available | $5             | —             | low    | 8      |
-| aduance.info       | available | $21.20         | $21.20        | low    | 7      |
 | adventurous.info   | available | $5.25          | $29.49        | low    | 11     |
 | aeronautic.info    | resell    | —              | —             | low    | 10     |
 | aesthetically.info | available | $5.25          | $29.49        | low    | 13     |
 | aestival.info      | available | $5             | $35.98        | low    | 8      |
 | affluentness.info  | available | $5.25          | $29.49        | low    | 12     |
+| afterview.info     | available | $5.25          | $29.49        | low    | 9      |
+| agri.info          | resell    | —              | —             | low    | 4      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 35,321 names in the live list today.
+- The files hold 1,000 rows of the 39,115 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=related_tld_page)
