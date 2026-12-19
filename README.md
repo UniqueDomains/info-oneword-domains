@@ -1,14 +1,14 @@
-# 84,892 Available One-Word .info Domains
+# 87,974 Available One-Word .info Domains
 
-84,892 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 121 .info sales in the last 12 months, median $400.
+87,974 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 121 .info sales in the last 12 months, median $400.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 84,892 names at unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.json) • [.com list (13,530 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (75,162 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,666)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/info-oneword-domains/stargazers)
+**[See all 87,974 names at unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.json) • [.com list (14,190 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (77,832 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/info-oneword-domains/stargazers)
 
 **How many one-word .info domains are still available?**
 
-84,892 of the 107,590 .info names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+87,974 of the 110,795 .info names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .info domain cost?**
 
@@ -51,7 +51,6 @@ The first 20 names of the file in alphabetical order.
 | accessory.info   | resell    | —              | —             | low    | 9      |
 | acetic.info      | available | $5             | $35.98        | low    | 6      |
 | achromasia.info  | available | $5.25          | $29.49        | low    | 10     |
-| acidophile.info  | available | $21.20         | $21.20        | low    | 10     |
 | acidulation.info | available | $3.31          | $21.94        | low    | 11     |
 | acrogen.info     | available | $5             | $29.49        | low    | 7      |
 | acropolis.info   | resell    | —              | —             | medium | 9      |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | adducin.info     | available | $5             | —             | low    | 7      |
 | adelphia.info    | available | $5             | —             | low    | 8      |
 | adjuring.info    | available | $5.25          | $29.49        | low    | 8      |
+| adventurous.info | available | $5.25          | $29.49        | low    | 11     |
 
 ## What is in the data
 
