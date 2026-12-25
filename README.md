@@ -1,14 +1,14 @@
-# 104,534 Available One-Word .info Domains
+# 107,984 Available One-Word .info Domains
 
-104,534 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 121 .info sales in the last 12 months, median $400.
+107,984 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 120 .info sales in the last 12 months, median $402.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 104,534 names at unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.json) • [.com list (19,913 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (92,404 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (29,779)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/info-oneword-domains/stargazers)
+**[See all 107,984 names at unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.json) • [.com list (21,114 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (95,680 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,155)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/info-oneword-domains/stargazers)
 
 **How many one-word .info domains are still available?**
 
-104,534 of the 127,891 .info names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+107,984 of the 131,507 .info names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .info domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $2.99, and renews at $29.99.
 
 **What do .info domains sell for?**
 
-121 .info sales in the last 12 months, median $400.
+120 .info sales in the last 12 months, median $402.
 
 ## Download
 
@@ -47,9 +47,11 @@ The first 20 names of the file in alphabetical order.
 | abstractize.info | available | $21.20         | $21.20        | low    | 11     |
 | abulia.info      | available | $5             | $29.49        | low    | 6      |
 | abydocomist.info | available | $5.25          | $29.49        | low    | 11     |
-| accelerate.info  | resell    | —              | —             | low    | 10     |
+| accelerate.info  | resell    | —              | —             | medium | 10     |
 | accessory.info   | resell    | —              | —             | low    | 9      |
+| accuse.info      | available | $5             | $29.49        | low    | 6      |
 | acetic.info      | available | $5             | $35.98        | low    | 6      |
+| achatour.info    | available | $3.31          | $21.94        | low    | 8      |
 | acidulation.info | available | $3.50          | $22.69        | low    | 11     |
 | acrogen.info     | available | $5             | $29.49        | low    | 7      |
 | acropolis.info   | resell    | —              | —             | medium | 9      |
@@ -58,8 +60,6 @@ The first 20 names of the file in alphabetical order.
 | adelphia.info    | available | $5             | —             | low    | 8      |
 | adjuring.info    | available | $5.25          | $29.49        | low    | 8      |
 | adultship.info   | available | $5             | —             | low    | 9      |
-| adventurous.info | available | $5.25          | $29.49        | low    | 11     |
-| aerify.info      | available | $3.31          | $21.94        | low    | 6      |
 
 ## What is in the data
 
