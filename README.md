@@ -1,14 +1,14 @@
-# 139,034 Available One-Word .info Domains
+# 140,342 Available One-Word .info Domains
 
-139,034 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 118 .info sales in the last 12 months, median $400.
+140,342 one-word .info names are free to register today, from $2.99 the first year at GoDaddy. Renewal there $29.99, ten times the first year. 118 .info sales in the last 12 months, median $400.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 139,034 names at unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.json) • [.com list (32,129 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (111,627 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/info-oneword-domains/stargazers)
+**[See all 140,342 names at unique.domains/tld/info](https://unique.domains/tld/info?utm_source=github&utm_medium=referral&utm_campaign=repo_info_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/info-oneword-domains/raw/main/info.json) • [.com list (32,630 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (112,837 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/info-oneword-domains/stargazers)
 
 **How many one-word .info domains are still available?**
 
-139,034 of the 163,667 .info names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+140,342 of the 164,998 .info names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .info domain cost?**
 
@@ -38,28 +38,28 @@ Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-
 
 The first 20 names of the file in alphabetical order.
 
-| domain           | status    | purchase_price | renewal_price | demand | length |
-| ---------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abience.info     | available | $5             | $29.49        | low    | 7      |
-| absolute.info    | resell    | —              | —             | medium | 8      |
-| abstractize.info | available | $21.20         | $21.20        | low    | 11     |
-| abulia.info      | available | $5             | $29.49        | low    | 6      |
-| abydocomist.info | available | $5.25          | $29.49        | low    | 11     |
-| accelerate.info  | resell    | —              | —             | medium | 10     |
-| accessory.info   | resell    | —              | —             | low    | 9      |
-| accuse.info      | available | $5             | $29.49        | low    | 6      |
-| acetic.info      | available | $5             | $35.98        | low    | 6      |
-| achatour.info    | available | $3.31          | $21.94        | low    | 8      |
-| acidulation.info | available | $3.50          | $22.69        | low    | 11     |
-| acrobatical.info | available | $5.25          | $29.49        | low    | 11     |
-| acrogen.info     | available | $5             | $29.49        | low    | 7      |
-| acropolis.info   | resell    | —              | —             | medium | 9      |
-| activity.info    | resell    | —              | —             | medium | 8      |
-| adventurous.info | available | $5.25          | $29.49        | low    | 11     |
-| aeronautic.info  | resell    | —              | —             | low    | 10     |
-| affinoid.info    | available | $5.25          | $29.49        | low    | 8      |
-| afterview.info   | available | $5.25          | $29.49        | low    | 9      |
-| agileness.info   | available | $3.31          | $21.94        | low    | 9      |
+| domain              | status    | purchase_price | renewal_price | demand | length |
+| ------------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abience.info        | available | $5             | $29.49        | low    | 7      |
+| absolute.info       | resell    | —              | —             | medium | 8      |
+| absorptiometry.info | available | $3.31          | $21.94        | low    | 14     |
+| abstractize.info    | available | $21.20         | $21.20        | low    | 11     |
+| abulia.info         | available | $5             | $29.49        | low    | 6      |
+| abydocomist.info    | available | $5.25          | $29.49        | low    | 11     |
+| accelerate.info     | resell    | —              | —             | medium | 10     |
+| accessory.info      | resell    | —              | —             | low    | 9      |
+| accuse.info         | available | $5             | $29.49        | low    | 6      |
+| achatour.info       | available | $3.31          | $21.94        | low    | 8      |
+| acidulation.info    | available | $3.50          | $22.69        | low    | 11     |
+| acrobatical.info    | available | $5.25          | $29.49        | low    | 11     |
+| acrogen.info        | available | $5             | $29.49        | low    | 7      |
+| acropolis.info      | resell    | —              | —             | medium | 9      |
+| activity.info       | resell    | —              | —             | medium | 8      |
+| adventurous.info    | available | $5.25          | $29.49        | low    | 11     |
+| aeronautic.info     | resell    | —              | —             | low    | 10     |
+| affinoid.info       | available | $5.25          | $29.49        | low    | 8      |
+| afterview.info      | available | $5.25          | $29.49        | low    | 9      |
+| agileness.info      | available | $3.31          | $21.94        | low    | 9      |
 
 ## What is in the data
 
